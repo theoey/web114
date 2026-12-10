@@ -11,7 +11,7 @@ function create(){
 
     //Chooseing the last name of your wrestler
     const lastName = prompt(`Last name? `, ["Reigns"]);
-
+    //gender of wrestler
     const gender = prompt(`Man or Woman wrestler?`, ["Man/Woman"]);
 
     //Picking a wrestler nickname, like "The American Nightmare" Cody Rhodes
@@ -24,7 +24,7 @@ function create(){
 button.addEventListener("click", create)
 
 
-
+//need to add a random image of the wrestler they are facing depending on if they are man or woman wrestler, need to grab about 8 images
 
 //step 8 need to tinker some on this section
 /** const trainingYears = prompt(`How many years have you been training? `, [10]);
