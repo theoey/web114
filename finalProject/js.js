@@ -5,16 +5,16 @@
 alert(`With MegaWrestlingMania 60 this year, it's time to see who will be facing the world champ in the main event!`);
 
 //Choosing the first name of your wrestler
-const charName = prompt(`"First name? `, ["Austin"]);
+const firstName = prompt(`"First name? `, ["Austin"]);
 
 //Chooseing the last name of your wrestler
-const petName = prompt(`Last name? `, ["Reigns"])
+const lastName = prompt(`Last name? `, ["Reigns"])
 
 //Picking a wrestler nickname, like "The American Nightmare" Cody Rhodes
 const nickName = prompt(`Choose an adjective? `, ["Glorious"])
 
-//step 7 need to add a finishing move prompt
-const superpower = prompt(`What superpower do you have?`, ["Invisibility"]);
+//finishing move prompt
+const finishingMove = prompt(`What is the name of your finishing move?`, ["Rock Bottom"]);
 
 //step 8 need to tinker some on this section
 const trainingYears = prompt(`How many years have you been training? `, [10]);
