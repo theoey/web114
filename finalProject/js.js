@@ -4,11 +4,14 @@
 
 alert(`With MegaWrestlingMania 60 this year, it's time to see who will be facing the world champ in the main event!`);
 
-
+//Choosing the first name of your wrestler
 const charName = prompt(`"First name? `, ["Austin"]);
 
-//step 6
-const petName = prompt(`What is your pet name? `, ["Rex"])
+//Chooseing the last name of your wrestler
+const petName = prompt(`Last name? `, ["Reigns"])
+
+//Picking a wrestler nickname, like "The American Nightmare" Cody Rhodes
+const nickName = prompt(`Choose an adjective? `, ["Glorious"])
 
 //step 7
 const superpower = prompt(`What superpower do you have?`, ["Invisibility"]);
@@ -34,8 +37,7 @@ alert(`Gathering magic for ${charName}...almost ready!`);
 
 //step 11
 let finalStory = alert(`=========================
-    Name: ${charName}
-    Pet: ${petName}
+    Name: ${nickName} ${charName}
     Superpower: ${superpower}
     Power Level: ${powerLevel}
     Monster fighter: ${fightMonsters}
