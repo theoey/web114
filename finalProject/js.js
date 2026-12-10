@@ -27,8 +27,8 @@ cleanGender = gender.toLowercase().trim();
 
 //Using switch to show specifc images of potential opponenet based on which gender they choose
 switch(gender){
-    case "Man"
-    case "Male"
+    case "man"
+    case "male"
         break
 
 
