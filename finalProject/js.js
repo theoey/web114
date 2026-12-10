@@ -30,24 +30,34 @@ function wrestlerImage(){
 cleanGender = gender.toLowercase().trim();
 
 //Using switch to show specifc images of potential opponenet based on which gender they choose
-/**switch(gender){
+switch(gender){
     case "man"
     case "male"
+        imgElement = [
+        //cmpunk
+        //cody
+        //mjf
+        //kenny omega
+        ]
         break
 
 
     case "woman"
     case "female"
+        imgElement = [
+        //becky
+        //toni
+        //mercedes
+        //rhea
+        ]
         break
 
 
 }
 
-//the pool of male wrestler images in the index
-let maleWrestlerImages = [];
+//this gives the random opponeent image bases on weather they are male or female
+const randomIndex = math.floor(math.random() * imgElement.length);
 
-//pool of femlae wreslter images in the index
-let womanWrestlerImages = [];
 
 //need to add a random image of the wrestler they are facing depending on if they are man or woman wrestler, need to grab about 8 images
 
