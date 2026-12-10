@@ -22,7 +22,7 @@ const nickName = prompt(`Choose an adjective? `, ["Glorious"])
 const finishingMove = prompt(`What is the name of your finishing move?`, ["Rock Bottom"]);
 
 //step 8 need to tinker some on this section
-const trainingYears = prompt(`How many years have you been training? `, [10]);
+/** const trainingYears = prompt(`How many years have you been training? `, [10]);
 const years = Number(trainingYears);
 console.log("trainingYears:", trainingYears, typeof trainingYears);
 console.log("years", years, typeof years);
@@ -45,12 +45,11 @@ let finalStory = alert(`=========================
     Name: ${nickName} ${charName}
     Superpower: ${superpower}
     Power Level: ${powerLevel}
-    Monster fighter: ${fightMonsters}
+    Monster fighter: ${fightMonsters}**/
 
-    In Forbidden Greens, a hero named ${charName} and 
-    his trusty companion ${petName} battle evil
-    with the power of ${superpower}! 
-    With a power level of ${powerLevel}, 
-    they seek to bring light to the kingdom!
+    In Forbidden Greens, a hero named ${firstName} and 
+    his trusty companion ${nickName} battle evil
+    with the power of ${finishingMove}! 
+   
 
     =======================`);
