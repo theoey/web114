@@ -23,7 +23,14 @@ function create(){
 
 button.addEventListener("click", create)
 
+switch(gender){
+    case Man
 
+
+    case Woman
+
+
+}
 //need to add a random image of the wrestler they are facing depending on if they are man or woman wrestler, need to grab about 8 images
 
 //step 8 need to tinker some on this section
