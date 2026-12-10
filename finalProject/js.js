@@ -51,7 +51,7 @@ switch(cleanGender){
         break;
     default:
         alert("Please enter man or woman");
-        return;
+        break;
 }
 
 //this gives the random opponeent image bases on weather they are male or female
