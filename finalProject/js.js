@@ -24,10 +24,12 @@ function create(){
 button.addEventListener("click", create)
 
 switch(gender){
-    case Man
+    case "Man"
+    case "Male"
 
 
-    case Woman
+    case "woman"
+    case "female"
 
 
 }
