@@ -40,17 +40,18 @@ function create(){
         case "man":
         case "male":
             const randomMale = Math.floor(Math.random() * maleWrestlers.length);
-            image = maleWrestlers[randomMale];
+            wrestlerImage = maleWrestlers[randomMale];
             break;
         case "woman":
         case "female":
             const randomFemale = Math.floor(Math.random() * femaleWrestlers.length);
+            wrestlerImage = femaleWrestlers[randomFemale];
             break;
         default:
             alert("Please enter man or woman");
             break; //figure out how to get this to go back to gender if they don't put in a gender
     }
-    document.getElementById('wrestler-image').src = image;
+    document.getElementById('wrestler-image').src = wrestlerImage.image;
     document.getElementById('wrestler-info').textContent = image.alert;
 };
 //event listener for when the button is clicked to start input prompts to create wrestler
