@@ -3,16 +3,16 @@
 const button = document.getElementById('start-button');
 
 const maleWrestlers = [
-    "/wrestlers/male/cmpunk.jpeg",
-    "/wrestlers/male/codyrhodes.jpeg",
-    "/wrestlers/male/kennyomega.jpeg",
-    "/wrestlers/male/mjf.jpeg"
+    "wrestlers/male/cmpunk.jpeg",
+    "wrestlers/male/codyrhodes.jpeg",
+    "wrestlers/male/kennyomega.jpeg",
+    "wrestlers/male/mjf.jpeg"
 ];
 
 const femaleWrestlers = [
-    "/wrestlers/female/becky.jpeg",
-    "/wrestlers/female/mercedesmone.jpeg",
-    "/wrestlers/female/tonistorm.jpeg"
+    "wrestlers/female/becky.jpeg",
+    "wrestlers/female/mercedesmone.jpeg",
+    "wrestlers/female/tonistorm.jpeg"
 ];
 
 
