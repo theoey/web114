@@ -3,21 +3,21 @@
 const button = document.getElementById('start-button');
 
 const maleWrestlers = [
-    "finalProject/wrestlers/male/cmpunk.jpeg",
-    "finalProject/wrestlers/male/codyrhodes.jpeg",
-    "finalProject/wrestlers/male/kennyomega.jpeg",
-    "finalProject/wrestlers/male/mjf.jpeg"
+    "/wrestlers/male/cmpunk.jpeg",
+    "/wrestlers/male/codyrhodes.jpeg",
+    "/wrestlers/male/kennyomega.jpeg",
+    "/wrestlers/male/mjf.jpeg"
 ];
 
 const femaleWrestlers = [
-    "finalProject/wrestlers/female/becky.jpeg",
-    "finalProject/wrestlers/female/mercedesmone.jpeg",
-    "finalProject/wrestlers/female/tonistorm.jpeg"
+    "/wrestlers/female/becky.jpeg",
+    "/wrestlers/female/mercedesmone.jpeg",
+    "/wrestlers/female/tonistorm.jpeg"
 ];
 
 
 function create(){
-    alert("With MegaWrestlingMania 60 this year, it's time to see who will be facing the world champ in the main event!")
+    alert("With Wrestlemania 50 this year, it's time to see who will be facing the world champ in the main event!")
 
       //Choosing the first name of your wrestler
     const firstName = prompt(`"First name? `, ["Austin"]);
@@ -55,16 +55,10 @@ function create(){
 button.addEventListener("click", create)
 
 
-const imgElement = document.getElementById('wrestler-image')
-
-//Using switch to show specifc images of potential opponenet based on which gender they choose
+const imgElement = document.getElementById('wrestler-image').src = image;
 
 
 
-
-
-
-//need to add a random image of the wrestler they are facing depending on if they are man or woman wrestler, need to grab about 8 images
 
 //step 8 need to tinker some on this section
 /** const trainingYears = prompt(`How many years have you been training? `, [10]);
