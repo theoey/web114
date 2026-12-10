@@ -1,5 +1,4 @@
 "use strict";
-//Need to rework this to create a pro wrestler
 
 const button = document.getElementById('start-button')
 
@@ -13,6 +12,7 @@ function create(){
     const lastName = prompt(`Last name? `, ["Reigns"]);
     //gender of wrestler
     const gender = prompt(`Man or Woman wrestler?`, ["Man/Woman"]);
+    cleanGender = gender.toLowercase().trim();
 
     //Picking a wrestler nickname, like "The American Nightmare" Cody Rhodes
     const nickName = prompt(`Choose an adjective? `, ["Glorious"]);
@@ -27,7 +27,7 @@ function wrestlerImage(){
     const imgElement = document.getElementById('wrestier-image')
 }
 //this will convert Gender input to lowercase and eliminate whitespace
-cleanGender = gender.toLowercase().trim();
+
 
 //Using switch to show specifc images of potential opponenet based on which gender they choose
 switch(cleanGender){
@@ -39,9 +39,7 @@ switch(cleanGender){
         //mjf
         //kenny omega
         ]
-        break
-
-
+        break;
     case "woman":
     case "female":
         imgElement = [
@@ -50,8 +48,10 @@ switch(cleanGender){
         //mercedes
         //rhea
         ]
-        break
-
+        break;
+    default:
+        alert("Please enter man or woman");
+        return;
 
 }
 
