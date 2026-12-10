@@ -13,10 +13,10 @@ const petName = prompt(`Last name? `, ["Reigns"])
 //Picking a wrestler nickname, like "The American Nightmare" Cody Rhodes
 const nickName = prompt(`Choose an adjective? `, ["Glorious"])
 
-//step 7
+//step 7 need to add a finishing move prompt
 const superpower = prompt(`What superpower do you have?`, ["Invisibility"]);
 
-//step 8
+//step 8 need to tinker some on this section
 const trainingYears = prompt(`How many years have you been training? `, [10]);
 const years = Number(trainingYears);
 console.log("trainingYears:", trainingYears, typeof trainingYears);
