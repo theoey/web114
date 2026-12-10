@@ -4,16 +4,16 @@ const button = document.getElementById('start-button');
 
 const maleWrestlers = [
     {image: "wrestlers/male/cmpunk.jpeg", alertText: "I'm the best in the world"},
-    "wrestlers/male/codyrhodes.jpeg",
-    "wrestlers/male/kennyomega.jpeg",
-    "wrestlers/male/mjf.jpeg"
+    {image: "wrestlers/male/codyrhodes.jpeg", alertText: "What do you wanna talk about?"},
+    {image: "wrestlers/male/kennyomega.jpeg", alertText: "Good day and BANG!"},
+    {image: "wrestlers/male/mjf.jpeg", alertText: "I'm better than you and you know it!"}
 ];
 
-const femaleWrestlers = [
+/**const femaleWrestlers = [
     "wrestlers/female/becky.jpeg",
     "wrestlers/female/mercedesmone.jpeg",
     "wrestlers/female/tonistorm.jpeg"
-];
+];**/
 
 
 function create(){
