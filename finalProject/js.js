@@ -12,7 +12,7 @@ function create(){
     const lastName = prompt(`Last name? `, ["Reigns"]);
     //gender of wrestler
     const gender = prompt(`Man or Woman wrestler?`, ["Man/Woman"]);
-    cleanGender = gender.toLowercase().trim();
+    cleanGender = gender.toLowerCase().trim();
 
     //Picking a wrestler nickname, like "The American Nightmare" Cody Rhodes
     const nickName = prompt(`Choose an adjective? `, ["Glorious"]);
