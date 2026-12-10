@@ -1,8 +1,13 @@
 "use strict";
 //Need to rework this to create a pro wrestler
 
+const button = document.getElementById('start-button')
+button.AddEventListner("click", create)
 
-alert(`With MegaWrestlingMania 60 this year, it's time to see who will be facing the world champ in the main event!`);
+function create(){
+    alert(`With MegaWrestlingMania 60 this year, it's time to see who will be facing the world champ in the main event!`);
+}    
+
 
 //Choosing the first name of your wrestler
 const firstName = prompt(`"First name? `, ["Austin"]);
