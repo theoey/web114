@@ -30,7 +30,7 @@ function wrestlerImage(){
 cleanGender = gender.toLowercase().trim();
 
 //Using switch to show specifc images of potential opponenet based on which gender they choose
-switch(gender){
+switch(cleanGender){
     case "man"
     case "male"
         imgElement = [
