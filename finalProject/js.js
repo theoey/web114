@@ -3,7 +3,7 @@
 const button = document.getElementById('start-button');
 
 const maleWrestlers = [
-    "wrestlers/male/cmpunk.jpeg",
+    {image: "wrestlers/male/cmpunk.jpeg", alertText: "I'm the best in the world"},
     "wrestlers/male/codyrhodes.jpeg",
     "wrestlers/male/kennyomega.jpeg",
     "wrestlers/male/mjf.jpeg"
@@ -51,6 +51,7 @@ function create(){
             break; //figure out how to get this to go back to gender if they don't put in a gender
     }
     const imgElement = document.getElementById('wrestler-image').src = image;
+    document.getElementById('wrestler-info').textContent = image.alert;
 };
 //event listener for when the button is clicked to start input prompts to create wrestler
 button.addEventListener("click", create)
@@ -59,8 +60,7 @@ button.addEventListener("click", create)
 
 
 //step 8 need to tinker some on this section
-/** const trainingYears = prompt(`How many years have you been training? `, [10]);
-const years = Number(trainingYears);
+/** 
 console.log("trainingYears:", trainingYears, typeof trainingYears);
 console.log("years", years, typeof years);
 
