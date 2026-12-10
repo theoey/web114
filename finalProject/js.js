@@ -36,7 +36,7 @@ function create(){
 
     let image = "";
 
-    switch(cleanGender){
+    switch(cleanGender){ //this gives the random opponeent image bases on weather they are male or female
         case "man":
         case "male":
             const randomMale = Math.floor(Math.random() * maleWrestlers.length);
@@ -60,8 +60,8 @@ const imgElement = document.getElementById('wrestler-image')
 //Using switch to show specifc images of potential opponenet based on which gender they choose
 
 
-//this gives the random opponeent image bases on weather they are male or female
-const randomIndex = math.floor(math.random() * imgElement.length);
+
+
 
 
 //need to add a random image of the wrestler they are facing depending on if they are man or woman wrestler, need to grab about 8 images
