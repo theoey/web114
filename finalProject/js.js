@@ -38,7 +38,7 @@ switch(cleanGender){
         //cody
         //mjf
         //kenny omega
-        ]
+        ];
         break;
     case "woman":
     case "female":
@@ -47,12 +47,11 @@ switch(cleanGender){
         //toni
         //mercedes
         //rhea
-        ]
+        ];
         break;
     default:
         alert("Please enter man or woman");
         return;
-
 }
 
 //this gives the random opponeent image bases on weather they are male or female
