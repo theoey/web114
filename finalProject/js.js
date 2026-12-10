@@ -50,7 +50,7 @@ function create(){
             alert("Please enter man or woman");
             break; //figure out how to get this to go back to gender if they don't put in a gender
     }
-    const imgElement = document.getElementById('wrestler-image').src = image;
+    imgElement = document.getElementById('wrestler-image').src = image;
     document.getElementById('wrestler-info').textContent = image.alert;
 };
 //event listener for when the button is clicked to start input prompts to create wrestler
