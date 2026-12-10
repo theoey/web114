@@ -22,6 +22,10 @@ function create(){
 }; 
 //event listener for when the button is clicked to start input prompts to create wrestler
 button.addEventListener("click", create)
+
+function wrestlerImage(){
+    const imgElement = document.getElementById('wrestier-image')
+}
 //this will convert Gender input to lowercase and eliminate whitespace
 cleanGender = gender.toLowercase().trim();
 
