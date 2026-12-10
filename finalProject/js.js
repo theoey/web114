@@ -1,6 +1,20 @@
 "use strict";
 
-const button = document.getElementById('start-button')
+const button = document.getElementById('start-button');
+
+const maleWrestlers = [
+    "finalProject/wrestlers/male/cmpunk.jpeg",
+    "finalProject/wrestlers/male/codyrhodes.jpeg",
+    "finalProject/wrestlers/male/kennyomega.jpeg",
+    "finalProject/wrestlers/male/mjf.jpeg"
+];
+
+const femaleWrestlers = [
+    "finalProject/wrestlers/female/becky.jpeg",
+    "finalProject/wrestlers/female/mercedesmone.jpeg",
+    "finalProject/wrestlers/female/tonistorm.jpeg"
+];
+
 
 function create(){
     alert("With MegaWrestlingMania 60 this year, it's time to see who will be facing the world champ in the main event!")
@@ -11,48 +25,40 @@ function create(){
     //Chooseing the last name of your wrestler
     const lastName = prompt(`Last name? `, ["Reigns"]);
     //gender of wrestler
-    const gender = prompt(`Man or Woman wrestler?`, ["Man/Woman"]);
-    cleanGender = gender.toLowerCase().trim();
+    const gender = prompt(`Man or Woman wrestler?`, []);
+    cleanGender = gender.toLowerCase().trim();  //this will convert Gender input to lowercase and eliminate whitespace
 
     //Picking a wrestler nickname, like "The American Nightmare" Cody Rhodes
     const nickName = prompt(`Choose an adjective? `, ["Glorious"]);
 
     //finishing move prompt
     const finishingMove = prompt(`What is the name of your finishing move?`, ["Rock Bottom"]);
-}; 
+
+    let image = "";
+
+    switch(cleanGender){
+        case "man":
+        case "male":
+            const randomMale = Math.floor(Math.random() * maleWrestlers.length);
+            image = maleWrestlers[randomMale];
+            break;
+        case "woman":
+        case "female":
+            const randomFemale = Math.floor(Math.random() * femaleWrestlers.length);
+            break;
+        default:
+            alert("Please enter man or woman");
+            break; //figure out how to get this to go back to gender if they don't put in a gender
+    }
+};
 //event listener for when the button is clicked to start input prompts to create wrestler
 button.addEventListener("click", create)
 
-function wrestlerImage(){
-    const imgElement = document.getElementById('wrestier-image')
-}
-//this will convert Gender input to lowercase and eliminate whitespace
 
+const imgElement = document.getElementById('wrestler-image')
 
 //Using switch to show specifc images of potential opponenet based on which gender they choose
-switch(cleanGender){
-    case "man":
-    case "male":
-        imgElement = [
-        //cmpunk
-        //cody
-        //mjf
-        //kenny omega
-        ];
-        break;
-    case "woman":
-    case "female":
-        imgElement = [
-        //becky
-        //toni
-        //mercedes
-        //rhea
-        ];
-        break;
-    default:
-        alert("Please enter man or woman");
-        break;
-}
+
 
 //this gives the random opponeent image bases on weather they are male or female
 const randomIndex = math.floor(math.random() * imgElement.length);
