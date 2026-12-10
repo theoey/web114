@@ -20,19 +20,31 @@ function create(){
     //finishing move prompt
     const finishingMove = prompt(`What is the name of your finishing move?`, ["Rock Bottom"]);
 }; 
-
+//event listener for when the button is clicked to start input prompts to create wrestler
 button.addEventListener("click", create)
+//this will convert Gender input to lowercase and eliminate whitespace
+cleanGender = gender.toLowercase().trim();
 
+//Using switch to show specifc images of potential opponenet based on which gender they choose
 switch(gender){
     case "Man"
     case "Male"
+        break
 
 
     case "woman"
     case "female"
+        break
 
 
 }
+
+//the pool of male wrestler images in the index
+let maleWrestlerImages = [];
+
+//pool of femlae wreslter images in the index
+let womanWrestlerImages = [];
+
 //need to add a random image of the wrestler they are facing depending on if they are man or woman wrestler, need to grab about 8 images
 
 //step 8 need to tinker some on this section
