@@ -6,20 +6,21 @@ button.addEventListener("click", create)
 
 function create(){
     alert("With MegaWrestlingMania 60 this year, it's time to see who will be facing the world champ in the main event!")
+    //Choosing the first name of your wrestler
+    const firstName = prompt(`"First name? `, ["Austin"]);
+
+    //Chooseing the last name of your wrestler
+    const lastName = prompt(`Last name? `, ["Reigns"])
+
+    //Picking a wrestler nickname, like "The American Nightmare" Cody Rhodes
+    const nickName = prompt(`Choose an adjective? `, ["Glorious"])
+
+    //finishing move prompt
+    const finishingMove = prompt(`What is the name of your finishing move?`, ["Rock Bottom"]);
 };    
 
 
-//Choosing the first name of your wrestler
-const firstName = prompt(`"First name? `, ["Austin"]);
 
-//Chooseing the last name of your wrestler
-const lastName = prompt(`Last name? `, ["Reigns"])
-
-//Picking a wrestler nickname, like "The American Nightmare" Cody Rhodes
-const nickName = prompt(`Choose an adjective? `, ["Glorious"])
-
-//finishing move prompt
-const finishingMove = prompt(`What is the name of your finishing move?`, ["Rock Bottom"]);
 
 //step 8 need to tinker some on this section
 /** const trainingYears = prompt(`How many years have you been training? `, [10]);
