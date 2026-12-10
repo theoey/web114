@@ -31,8 +31,8 @@ cleanGender = gender.toLowercase().trim();
 
 //Using switch to show specifc images of potential opponenet based on which gender they choose
 switch(cleanGender){
-    case "man"
-    case "male"
+    case "man":
+    case "male":
         imgElement = [
         //cmpunk
         //cody
@@ -42,8 +42,8 @@ switch(cleanGender){
         break
 
 
-    case "woman"
-    case "female"
+    case "woman":
+    case "female":
         imgElement = [
         //becky
         //toni
