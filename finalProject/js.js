@@ -48,11 +48,11 @@ let finalStory = alert(`=========================
     Name: ${nickName} ${charName}
     Superpower: ${superpower}
     Power Level: ${powerLevel}
-    Monster fighter: ${fightMonsters}**/
+    Monster fighter: ${fightMonsters}
 
     In Forbidden Greens, a hero named ${firstName} and 
     his trusty companion ${nickName} battle evil
     with the power of ${finishingMove}! 
    
 
-    =======================`);
+    =======================`); **/
