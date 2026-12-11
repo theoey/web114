@@ -23,15 +23,15 @@ const maleWrestlers = [
 
 const femaleWrestlers = [
     {image: "wrestlers/female/becky.jpeg", 
-     alertText: "I'm the Man!"
+     alertText: "I'm the Man!",
      subText: "Becky Lynch"
     },
     {image: "wrestlers/female/mercedesmone.jpeg", 
-     alertText: "The blueprint is in the building!"
+     alertText: "The blueprint is in the building!",
      subText: "Mercdes Mone"
     },
     {image: "wrestlers/female/tonistorm.jpeg", 
-     alertText: "It's Timeless Toni Storm!"
+     alertText: "It's Timeless Toni Storm!",
      subText: "Toni Storm"
     }
 ];
