@@ -22,9 +22,18 @@ const maleWrestlers = [
 ];
 
 const femaleWrestlers = [
-    {image: "wrestlers/female/becky.jpeg", alertText: "I'm the Man!"},
-    {image: "wrestlers/female/mercedesmone.jpeg", alertText: "The blueprint is in the building!"},
-    {image: "wrestlers/female/tonistorm.jpeg", alertText: "It's Timeless Toni Storm!"}
+    {image: "wrestlers/female/becky.jpeg", 
+     alertText: "I'm the Man!"
+     subText: "Becky Lynch"
+    },
+    {image: "wrestlers/female/mercedesmone.jpeg", 
+     alertText: "The blueprint is in the building!"
+     subText: "Mercdes Mone"
+    },
+    {image: "wrestlers/female/tonistorm.jpeg", 
+     alertText: "It's Timeless Toni Storm!"
+     subText: "Toni Storm"
+    }
 ];
 
 
