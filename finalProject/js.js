@@ -52,7 +52,7 @@ function create(){
             break; //figure out how to get this to go back to gender if they don't put in a gender
     }
     document.getElementById('wrestler-image').src = wrestlerImage.image;
-    document.getElementById('wrestler-info').textContent = image.alert;
+    document.getElementById('wrestler-info').textContent = wrestlerImage.alert;
 };
 //event listener for when the button is clicked to start input prompts to create wrestler
 button.addEventListener("click", create)
