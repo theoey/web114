@@ -54,7 +54,7 @@ function create(){
 
     console.log("Chosen wrestler:", opposingWrestler);
     document.getElementById('wrestler-image').src = opposingWrestler.image;
-    document.getElementById('wrestler-info').textContent = opposingWrestler.alert;
+    document.getElementById('wrestler-info').textContent = opposingWrestler.alertText;
 };
 //event listener for when the button is clicked to start input prompts to create wrestler
 button.addEventListener("click", create)
