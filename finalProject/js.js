@@ -3,10 +3,22 @@
 const button = document.getElementById('start-button');
 
 const maleWrestlers = [
-    {image: "wrestlers/male/cmpunk.jpeg", alertText: "I'm the best in the world"},
-    {image: "wrestlers/male/codyrhodes.jpeg", alertText: "What do you wanna talk about?"},
-    {image: "wrestlers/male/kennyomega.jpeg", alertText: "Good day and BANG!"},
-    {image: "wrestlers/male/mjf.jpeg", alertText: "I'm better than you and you know it!"}
+    {image: "wrestlers/male/cmpunk.jpeg", 
+     alertText: "I'm the best in the world",
+     subText: "CM Punk"
+    },
+    {image: "wrestlers/male/codyrhodes.jpeg", 
+     alertText: "What do you wanna talk about?",
+     subText: "Cody Rhodes"
+    },
+    {image: "wrestlers/male/kennyomega.jpeg", 
+     alertText: "Good day and BANG!",
+     subText: "Kenny Omega"
+    },
+    {image: "wrestlers/male/mjf.jpeg", 
+     alertText: "I'm better than you and you know it!",
+     subText: "MJF"
+    }
 ];
 
 const femaleWrestlers = [
