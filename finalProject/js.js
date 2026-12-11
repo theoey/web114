@@ -59,7 +59,8 @@ function create(){
 //event listener for when the button is clicked to start input prompts to create wrestler
 button.addEventListener("click", create)
 
-
+//loading opponent
+alert(`Finding match opponent for ${nickName} ${firstName} ${lastName}...almost ready!`);
 
 
 //step 8 need to tinker some on this section
@@ -77,8 +78,7 @@ const fightMonsters = confirm(`Does ${charName} like fightng monsters?
 console.log("fightMonsters", fightMonsters, typeof fightMonsters);
 
 
-//step 10
-alert(`Gathering magic for ${charName}...almost ready!`);
+
 
 //step 11
 let finalStory = alert(`=========================
