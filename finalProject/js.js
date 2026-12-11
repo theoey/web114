@@ -51,7 +51,8 @@ function create(){
             alert("Please enter man or woman");
             break; //figure out how to get this to go back to gender if they don't put in a gender
     }
-
+    //loading opponent
+    alert(`Finding match opponent for ${nickName} ${firstName} ${lastName}...almost ready!`);
     console.log("Chosen wrestler:", opposingWrestler);
     document.getElementById('wrestler-image').src = opposingWrestler.image;
     document.getElementById('wrestler-info').textContent = opposingWrestler.alertText;
@@ -59,8 +60,7 @@ function create(){
 //event listener for when the button is clicked to start input prompts to create wrestler
 button.addEventListener("click", create)
 
-//loading opponent
-alert(`Finding match opponent for ${nickName} ${firstName} ${lastName}...almost ready!`);
+
 
 
 //step 8 need to tinker some on this section
