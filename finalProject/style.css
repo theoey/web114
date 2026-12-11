@@ -12,11 +12,13 @@ h1 { color: #2c3e50; }
     max-width: 300px;
     display: block;
     margin: 0 auto;
-    border: 5px solid #2c3e50;
+    border: 5px solid #1db418;
 }
 
 #wrestler-info {
     color: red;
-    text-shadow: 8px 8px 8px cornflowerblue;
+    font-size: 24px;
+    text-align: center;
+    text-shadow: 2px 2px 4px rgb(207, 99, 22);
     font-weight: bold;
 }
