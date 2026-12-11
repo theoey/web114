@@ -55,7 +55,7 @@ function create(){
     //finishing move prompt
     const finishingMove = prompt(`What is the name of your finishing move?`, ["Rock Bottom"]);
 
-    const yearsPro = prompt(`How many years in the ring?,` []);
+    const yearsPro = prompt(`How many years in the ring?`, []);
 
     let opposingWrestler = "";
 
