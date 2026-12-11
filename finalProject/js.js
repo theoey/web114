@@ -34,7 +34,7 @@ function create(){
     //finishing move prompt
     const finishingMove = prompt(`What is the name of your finishing move?`, ["Rock Bottom"]);
 
-    let image = "";
+    let wrestlerImage = "";
 
     switch(cleanGender){ //this gives the random opponeent image bases on weather they are male or female
         case "man":
