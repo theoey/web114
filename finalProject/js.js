@@ -55,6 +55,8 @@ function create(){
     //finishing move prompt
     const finishingMove = prompt(`What is the name of your finishing move?`, ["Rock Bottom"]);
 
+    const yearsPro = prompt(`How many years in the ring?,` []);
+
     let opposingWrestler = "";
 
     switch(cleanGender){ //this gives the random opponeent image bases on weather they are male or female
@@ -81,36 +83,14 @@ function create(){
 //event listener for when the button is clicked to start input prompts to create wrestler
 button.addEventListener("click", create)
 
+//Match promo for main event
+let finalMatch = alert(`=========================
+    Name: ${nickName} ${firstNameName} ${lastName}
+    Finishing Move: ${finishingMove}
+    Years wrestling: ${yearsPro}
 
-
-
-//step 8 need to tinker some on this section
-/** 
-console.log("trainingYears:", trainingYears, typeof trainingYears);
-console.log("years", years, typeof years);
-
-const powerLevel = years * 10;
-console.log("powerLevel", powerLevel, typeof powerLevel);
-
-//step 9
-const fightMonsters = confirm(`Does ${charName} like fightng monsters? 
-    Click OK for Yes 
-    Click Cancel for NO`)
-console.log("fightMonsters", fightMonsters, typeof fightMonsters);
-
-
-
-
-//step 11
-let finalStory = alert(`=========================
-    Name: ${nickName} ${charName}
-    Superpower: ${superpower}
-    Power Level: ${powerLevel}
-    Monster fighter: ${fightMonsters}
-
-    In Forbidden Greens, a hero named ${firstName} and 
-    his trusty companion ${nickName} battle evil
-    with the power of ${finishingMove}! 
+    At Wrestlemani 50, challenger ${opposingWrestler} and 
+    battle for the World Heavyweight Championship!
    
 
-    =======================`); **/
+    =======================`);
