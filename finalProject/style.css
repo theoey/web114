@@ -1,30 +1,41 @@
 /**Jospeh Harris Final Project CSS 12/10/26**/
+
+.orbitron-font { /**added this Google font because it gives a retro meets techno vibe that I dig**/
+  font-family: "Orbitron", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+}
+
 body {
-font-family: Arial, sans-serif;
+font-family: "Orbitron", sans-serif;
 text-align: center;
 padding: 40px;
 background-color: #3f719d;
 }
 
-h1 { color: #2c3e50; }
+h1 { 
+    color: #000000; 
+    font-weight: bold;
+}
 
-#start-button {
+#start-button { /**added some spacing between button and image**/
     margin-bottom: 10px;
 }
 
-#directions {
+#directions { /**keep it center, keep it visible**/
     color: black;
     font-size: 24px;
     text-align: center;
     font-weight: bold;
 }
 
-#wrestler-image {
+#wrestler-image { /**added the green border to make it stand out, plus I love neon green**/
     max-width: 300px;
     margin-top: 5px;
     display: block;
     margin: 0 auto;
-    border: 5px solid #1db418;
+    border: 5px solid #1db418; /**Wanted border to give some depth to image**/
     border-radius: .75rem;
 }
 
@@ -32,7 +43,7 @@ h1 { color: #2c3e50; }
     color: red;
     font-size: 24px;
     text-align: center;
-    text-shadow: 2px 2px 4px rgb(207, 99, 22);
+    text-shadow: 2px 2px 4px rgb(207, 99, 22); /**Little bit of shadow, I'm a sucker for shadow**/
     font-weight: bold;
 }
 
@@ -41,3 +52,7 @@ h1 { color: #2c3e50; }
     font-size: 22px;
     font-weight: bold;
 }
+
+/**So I know the colors kind of clash, but that's what I wanted. I don't really know color theory, so I decided to use colors
+that I like to use often. I used a Google font I've bookmarked for awhile because it gives the vibe of text you would see
+on wrestling broadcasts in the 80s, when events like Wrestlemania and Summerslam were just getting started**/

@@ -4,34 +4,34 @@
 const button = document.getElementById('start-button');
 
 const maleWrestlers = [
-    {image: "wrestlers/male/cmpunk.jpeg", 
+    {image: "wrestlers/male/cmpunk.jpeg", //the Goat
      alertText: "I'm the best in the world",
      subText: "CM Punk"
     },
-    {image: "wrestlers/male/codyrhodes.jpeg", 
+    {image: "wrestlers/male/codyrhodes.jpeg", //the current standard
      alertText: "What do you wanna talk about?",
      subText: "Cody Rhodes"
     },
-    {image: "wrestlers/male/kennyomega.jpeg", 
+    {image: "wrestlers/male/kennyomega.jpeg", //Best Bout Machine
      alertText: "Good day and BANG!",
      subText: "Kenny Omega"
     },
-    {image: "wrestlers/male/mjf.jpeg", 
+    {image: "wrestlers/male/mjf.jpeg", //The future CM Punk
      alertText: "I'm better than you and you know it!",
      subText: "MJF"
     }
 ];
 
 const femaleWrestlers = [
-    {image: "wrestlers/female/becky.jpeg", 
+    {image: "wrestlers/female/becky.jpeg", //No woman compares on the mic
      alertText: "I'm the Man!",
      subText: "Becky Lynch"
     },
-    {image: "wrestlers/female/mercedesmone.jpeg", 
+    {image: "wrestlers/female/mercedesmone.jpeg", //Consistently puts out banger matches
      alertText: "The blueprint is in the building!",
      subText: "Mercdes Mone"
     },
-    {image: "wrestlers/female/tonistorm.jpeg", 
+    {image: "wrestlers/female/tonistorm.jpeg", //the most creative woman wrestler on the planet
      alertText: "It's Timeless Toni Storm!",
      subText: "Toni Storm"
     }
@@ -55,12 +55,12 @@ function create(){
 
     //finishing move prompt
     const finishingMove = prompt(`What is the name of your finishing move?`, ["Rock Bottom"]);
-
+    //how many years you've been a pro wrestler
     const yearsPro = prompt(`How many years in the ring?`, []);
 
     let opposingWrestler = "";
 
-    switch(cleanGender){ //this gives the random opponeent image bases on weather they are male or female
+    switch(cleanGender){ //this gives the random opponeent image based on weather they are male or female
         case "man":
         case "male":
             const randomMale = Math.floor(Math.random() * maleWrestlers.length);
@@ -73,7 +73,7 @@ function create(){
             break;
         default:
             alert("Please enter man or woman");
-            break; //figure out how to get this to go back to gender if they don't put in a gender
+            break; 
     }
     //loading opponent
     alert(`Finding match opponent for ${nickname} ${firstName} ${lastName}...almost ready!`);
