@@ -34,25 +34,27 @@ function create(){
     //finishing move prompt
     const finishingMove = prompt(`What is the name of your finishing move?`, ["Rock Bottom"]);
 
-    let wrestlerImage = "";
+    let opposingWrestler = "";
 
     switch(cleanGender){ //this gives the random opponeent image bases on weather they are male or female
         case "man":
         case "male":
             const randomMale = Math.floor(Math.random() * maleWrestlers.length);
-            wrestlerImage = maleWrestlers[randomMale];
+            opposingWrestler = maleWrestlers[randomMale];
             break;
         case "woman":
         case "female":
             const randomFemale = Math.floor(Math.random() * femaleWrestlers.length);
-            wrestlerImage = femaleWrestlers[randomFemale];
+            opposingWrestler = femaleWrestlers[randomFemale];
             break;
         default:
             alert("Please enter man or woman");
             break; //figure out how to get this to go back to gender if they don't put in a gender
     }
-    document.getElementById('wrestler-image').src = wrestlerImage.image;
-    document.getElementById('wrestler-info').textContent = wrestlerImage.alert;
+
+    console.log("Chosen wrestler:", opposingWrestler);
+    document.getElementById('wrestler-image').src = opposingWrestler.image;
+    document.getElementById('wrestler-info').textContent = opposingWrestler.alert;
 };
 //event listener for when the button is clicked to start input prompts to create wrestler
 button.addEventListener("click", create)
