@@ -9,11 +9,11 @@ const maleWrestlers = [
     {image: "wrestlers/male/mjf.jpeg", alertText: "I'm better than you and you know it!"}
 ];
 
-/**const femaleWrestlers = [
-    "wrestlers/female/becky.jpeg",
-    "wrestlers/female/mercedesmone.jpeg",
-    "wrestlers/female/tonistorm.jpeg"
-];**/
+const femaleWrestlers = [
+    {image: "wrestlers/female/becky.jpeg", alertText: "I'm the Man!"},
+    {image: "wrestlers/female/mercedesmone.jpeg", alertText: "The blueprint is in the building!"},
+    {image: "wrestlers/female/tonistorm.jpeg", alertText: "It's Timeless Toni Storm!"}
+];
 
 
 function create(){
