@@ -1,3 +1,4 @@
+/**Joseph Harris Final Project JS 12/10/26**/
 "use strict";
 
 const button = document.getElementById('start-button');
@@ -50,7 +51,7 @@ function create(){
     const cleanGender = gender.toLowerCase().trim();  //this will convert Gender input to lowercase and eliminate whitespace
 
     //Picking a wrestler nickname, like "The American Nightmare" Cody Rhodes
-    const nickName = prompt(`Choose an adjective? `, ["Glorious"]);
+    const nickname = prompt(`Choose an adjective? `, ["Glorious"]);
 
     //finishing move prompt
     const finishingMove = prompt(`What is the name of your finishing move?`, ["Rock Bottom"]);
@@ -75,22 +76,24 @@ function create(){
             break; //figure out how to get this to go back to gender if they don't put in a gender
     }
     //loading opponent
-    alert(`Finding match opponent for ${nickName} ${firstName} ${lastName}...almost ready!`);
+    alert(`Finding match opponent for ${nickname} ${firstName} ${lastName}...almost ready!`);
     console.log("Chosen wrestler:", opposingWrestler);
     document.getElementById('wrestler-image').src = opposingWrestler.image;
     document.getElementById('wrestler-info').textContent = opposingWrestler.alertText;
+    document.getElementById('wrestler-subtext').textContent = opposingWrestler.subText;
+
+
+    //Match promo for main event
+    let finalMatch = alert(`
+        Name: ${nickname} ${firstName} ${lastName}
+        Finishing Move: ${finishingMove}
+        Years wrestling: ${yearsPro}
+
+        At Wrestlemania 50, 
+        you'll face challenger ${opposingWrestler.subText} 
+        and battle for the World Heavyweight Championship!`);
 };
 //event listener for when the button is clicked to start input prompts to create wrestler
 button.addEventListener("click", create)
 
-//Match promo for main event
-let finalMatch = alert(`=========================
-    Name: ${nickName} ${firstNameName} ${lastName}
-    Finishing Move: ${finishingMove}
-    Years wrestling: ${yearsPro}
 
-    At Wrestlemani 50, challenger ${opposingWrestler} and 
-    battle for the World Heavyweight Championship!
-   
-
-    =======================`);

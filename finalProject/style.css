@@ -1,4 +1,4 @@
-
+/**Jospeh Harris Final Project CSS 12/10/26**/
 body {
 font-family: Arial, sans-serif;
 text-align: center;
@@ -9,11 +9,15 @@ background-color: #3f719d;
 h1 { color: #2c3e50; }
 
 #start-button {
-    margin-bottom: 5px;
-
+    margin-bottom: 10px;
 }
 
-
+#directions {
+    color: black;
+    font-size: 24px;
+    text-align: center;
+    font-weight: bold;
+}
 
 #wrestler-image {
     max-width: 300px;
@@ -21,6 +25,7 @@ h1 { color: #2c3e50; }
     display: block;
     margin: 0 auto;
     border: 5px solid #1db418;
+    border-radius: .75rem;
 }
 
 #wrestler-info {
@@ -28,5 +33,11 @@ h1 { color: #2c3e50; }
     font-size: 24px;
     text-align: center;
     text-shadow: 2px 2px 4px rgb(207, 99, 22);
+    font-weight: bold;
+}
+
+#wrestler-subtext {
+    color:rgb(207, 99, 22);
+    font-size: 22px;
     font-weight: bold;
 }
